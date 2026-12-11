@@ -1,14 +1,22 @@
 # PEH — Pi Engineering Harness
 
-Pi Agent의 경량 구조를 유지하면서 업무 접수, 프로젝트 탐색, 계획, TODO, 검증 및 세션 연속성을 지원하는 확장 패키지입니다.
+Pi Agent의 경량 구조를 유지하면서 업무 초기화, 프로젝트 탐색, 계획, TODO 및 검증을 지원하는 확장 패키지.
 
-## 개발 목표
-- Pi Core 수정 없이 Extension, Hook, Skill, Custom Tool 활용
-- 모델 및 Provider 독립성, 로컬 LLM 지원
-- 단순 질의에는 최소 개입, 복합 업무에는 명시적 계획 및 검증
-- Windows/Linux 지원 목표
+## v0.1.0 (개발판)
+- 사용자 요청 시 업무 수행 지침 자동 주입
+- 구조화된 업무 목표 및 TODO 등록 도구
+- TODO 상태 조회 및 갱신, 터미널 위젯
+- 업무 종료 시 미완료 항목 알림
+- 업무 초기화 Skill
 
-## 현재 상태
-v0.1 개발 초기 단계. 실제 Pi 런타임 호환성 및 운영 검증 전에는 안정 릴리스로 간주하지 않습니다.
-
-설계 및 개발 규칙은 후속 문서에서 관리합니다.
+## 설치 및 시험
+Pi가 설치된 환경에서:
+```sh
+git clone https://github.com/kjlee-inlct/PEH.git
+cd PEH
+node --test tests/*.test.mjs
+pi -e ./extensions/index.ts
+```
+패키지 설치 후보: `pi install git:github.com/kjlee-inlct/PEH`.
+실제 Pi 런타임 연동은 아직 검증되지 않았습니다. 현재 업무 상태는 메모리 기반이며 세션 영속화 및 강제 실행 게이트는 미구현입니다.
+설계: [ARCHITECTURE](docs/ARCHITECTURE.md), [ROADMAP](docs/ROADMAP.md), [HANDOFF](docs/SESSION-HANDOFF.md).

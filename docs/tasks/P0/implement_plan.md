@@ -19,3 +19,6 @@ P0.0 DONE: main 및 기존 코드/문서 확인. P0.1 TODO: 다음 에이전트�
 
 ## P0.1 세부 조사
 공식 package.json 및 Extension API 타입·로더·before_agent_start/session_start/agent_end 및 세션 교체/복원 이벤트, registerTool execute 시그니처, TypeBox 의존성, setWidget/appendEntry, Skill/Package 발견 경로, 공식 TODO/plan-mode/subagent 예제를 실제 파일 기준 조사. 최신 태그와 PEH 지원 후보를 구분하고 미확정 사유를 기록한다. 결과: docs/research/01-PI-CORE.md.
+
+## P0.1 체크포인트 (2026-12-12)
+Pi v1.10.0 tag SHA 23b38e60d3506a7fefc2b31db65e680f4d7a8350 고정. 주요 API/loader/resource/session 및 예제 소스 검토 일부 완료. research/01-PI-CORE.md의 남은 항목(실제 npm 배포, manifest parser, session/compaction, plan/subagent 상세)부터 진행. P0.1 IN_PROGRESS; P0.2 미착수.

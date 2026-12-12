@@ -13,3 +13,6 @@
 - 실행 명령: node --test tests/*.test.mjs; pi --version; pi -e ./extensions/index.ts (Pi 설치 필요). 실제 DGX/LLM 검증은 별도 환경 및 운영 승인 필요.
 - 새 세션은 AGENTS.md, CURRENT.md, task.md, 연구 INDEX 및 활성 계획을 읽고 원격 HEAD/PR 확인 후 P0.1부터 진행한다. 현재 대화 재입력 불필요.
 - 작업 기준 SHA는 과거 코드 기준이며 최신 문서 커밋은 Git에서 확인한다. SESSION-LOG.md에 누적 기록 유지.
+
+## P0.1 중간 인수인계
+Pi v1.10.0 (23b38e60d3506a7fefc2b31db65e680f4d7a8350) 소스 분석 및 MIT/Node >=22.19.0 확인. research/01-PI-CORE.md에 증거와 남은 항목 기록. npm 실제 배포 미확인; P0.1 IN_PROGRESS. P1 실행 시험은 별도. 다음은 P0.1 미완료 항목.

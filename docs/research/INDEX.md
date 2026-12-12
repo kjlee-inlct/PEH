@@ -1,10 +1,10 @@
 # 오픈소스 연구 인덱스
 
-2026-12-12 정리. 아래는 이전 공개 자료 중심 후보 발굴 결과이며, 현재 세션에서 각 후보의 존재·기능·라이선스·SHA를 독립 검증하지 않았다. 모든 항목은 TODO. 기능 설명은 조사 가설이지 검증된 사실이 아니다.
+2026-12-12 정리. 아래는 이전 공개 자료 중심 후보 발굴 결과이며, 현재 세션에서 각 후보의 존재·기능·라이선스·SHA를 독립 검증하지 않았다. P0.1은 IN_PROGRESS, 나머지는 TODO. 기능 설명은 조사 가설이지 검증된 사실이 아니다.
 
 | Task | 후보 및 URL | 분석 목표 | 결과 문서(예정) |
 |---|---|---|---|
-| P0.1 | https://github.com/earendil-works/pi ; https://docs.pi.dev/latest/extensions | 공식 이벤트·Tool·Widget·Session·Package·Skill·Plan/Subagent 예제 | 01-PI-CORE.md |
+| P0.1 | https://github.com/earendil-works/pi ; https://docs.pi.dev/latest/extensions | 공식 이벤트·Tool·Widget·Session·Package·Skill·Plan/Subagent 예제 | [01-PI-CORE.md](01-PI-CORE.md) — IN_PROGRESS |
 | P0.2 | https://github.com/MuseLinn/pi-muselinn-harness | Goal/Plan/Task/TODO/Hook/Permission/Swarm/Cron/UI 후보 | 02-PI-MUSELINN-HARNESS.md |
 | P0.3 | https://github.com/1aboveio/pi-better-harness | Goal/TODO/Review/Sandbox/Background/SSH 후보 | 03-PI-BETTER-HARNESS.md |
 | P0.4 | https://github.com/Kilo-Org/kilocode | 최초 요청, 프롬프트, Tool, 업무 위임, 규칙, 권한 | 04-KILO-CODE.md |

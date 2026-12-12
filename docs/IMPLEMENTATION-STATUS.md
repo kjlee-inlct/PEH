@@ -22,3 +22,6 @@
 재현 명령: npm test 또는 node --test tests/*.test.mjs. Pi 설치 환경에서 pi --version, pi -e ./extensions/index.ts. 설치 후보: pi install git:github.com/kjlee-inlct/PEH. 실제 호환 버전 및 설치 성공은 아직 확정하지 않았다.
 
 현재 상태는 메모리 기반. 활성 계획 교체 불가, 종료 경고는 강제 완료 Gate가 아님. 모델의 TODO 상태 보고는 시험 통과 증거가 아니다. 운영 환경 변경 없음.
+
+## P0.1 소스 조사 중간 결과
+Pi v1.10.0 소스 기준 5인자 execute, TypeBox 및 widget/event API 일치 확인. 런타임 인증 NOT_RUN. Node >=22.19.0 요구; 이전 22.16.0은 Pi 기준 미달. 세부 근거 research/01-PI-CORE.md.

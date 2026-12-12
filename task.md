@@ -4,7 +4,7 @@
 
 ## P0 — 기준 확보 및 오픈소스 조사
 - [x] P0.0 기존 PEH 기준 소스·문서·main 확인 (DONE; 기준 681d9182080f02cfd9dc1e37dafb9bfe540e38d4)
-- [ ] P0.1 Pi 공식 Core/API/Package/Skill/Session 예제 분석 및 지원 버전 고정 (TODO)
+- [ ] P0.1 Pi 공식 Core/API/Package/Skill/Session 예제 분석 및 지원 버전 고정 (IN_PROGRESS; research/01-PI-CORE.md)
 - [ ] P0.2 pi-muselinn-harness 소스 분석 (TODO)
 - [ ] P0.3 pi-better-harness 소스 분석 (TODO)
 - [ ] P0.4 Kilo Code 최초 요청 및 계획·도구·권한 흐름 분석 (TODO)

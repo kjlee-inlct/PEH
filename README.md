@@ -20,3 +20,6 @@ pi -e ./extensions/index.ts
 패키지 설치 후보: `pi install git:github.com/kjlee-inlct/PEH`.
 실제 Pi 런타임 연동은 아직 검증되지 않았습니다. 현재 업무 상태는 메모리 기반이며 세션 영속화 및 강제 실행 게이트는 미구현입니다.
 설계: [ARCHITECTURE](docs/ARCHITECTURE.md), [ROADMAP](docs/ROADMAP.md), [HANDOFF](docs/SESSION-HANDOFF.md).
+
+## 개발 재개 및 영구 문서
+어떤 에이전트든 [AGENTS.md](AGENTS.md)와 [CURRENT.md](CURRENT.md), [task.md](task.md)에서 시작한다. 현재는 오픈소스 소스 분석 및 채택 판단을 먼저 진행한다. [연구 인덱스](docs/research/INDEX.md), [요구사항](docs/REQUIREMENTS.md), [구현/검증 현황](docs/IMPLEMENTATION-STATUS.md), [문서 표준](docs/DOCUMENTATION-STANDARD.md)을 참조한다.
